@@ -629,13 +629,13 @@ Recette OK
 
 ## Sprint 3
 
-/!\ Penser à améliorer les performances d'Ollama (ex: augmenter la mémoire allouée, vérifier les paramètres de thread, etc.) pour éviter les lenteurs lors des appels LLM.
-
 🚀 API Conversations
 
-- Consultation
-- Suppression
-- Historique
+- Consultation (getAll, getById)
+- Suppression (deleteById, deleteAll)
+- Historique (getAllMessagesByConversationId)
+
+Recette OK
 
 ---
 
@@ -705,7 +705,7 @@ mcp_tool_duration_seconds (Histogramme) : Temps d'exécution de chaque outil ext
 - RAG + MCP combinés
 - Génération de plans et recommandations
 
-## Spring 7
+## Sprint 7
 
 - Créer les tests unitaires
 - Passer Sonar sur le projet
